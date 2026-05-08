@@ -1,16 +1,33 @@
-# React + Vite
+## PROJECT SHOWCASER
+ABOUT
+This is a simple website built to show off a collection of projects. It lets users see a list of professional work in one place. The main goal was to make it easy for people to find and look through different project details quickly.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## WEBSITE DESIGN
+The site is broken down into small, easy-to-manage pieces called components. It has a Header at the top, an About section on the side, and a Main area for all the articles. Everything is organized so it looks clean and works well on any screen size.
 
-Currently, two official plugins are available:
+It uses style to keep things clear. Instead of being cluttered, it uses basic HTML tags like <header>, <main>, and <article> to keep the code and the layout neat.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## TECH STACK
+REACT
+JSX
+VITE
+VANILLA CSS
+## FEATURES
+Reusable Parts: Uses the same code structure to show different projects.
 
-## React Compiler
+Automatic Data: Pulls info from a file and shows it on the screen automatically.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Smart Fallbacks: If an image or date is missing, the site fills it in with a default one.
 
-## Expanding the ESLint configuration
+Tested Code: Checked with tools to make sure everything loads correctly.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Add & Delete Projects: Users can add new projects to the showcase and delete existing ones using the functional delete button.
+
+## ABOVE AND BEYOND
+This project goes above and beyond the initial requirements by implementing a fully functional delete feature. Users can remove added projects by clicking the X button on any project card, enhancing the interactivity and user experience of the application.
+
+## LICENSES
+This project uses the MIT Student License.
+
+## AUTHOR
+Jaden Afrika

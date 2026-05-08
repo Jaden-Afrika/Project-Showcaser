@@ -22,23 +22,25 @@ function App() {
     setProjects([...projects, { ...project, id: Date.now() }]);
   };
 
+  const deleteProject = (id) => {
+    setProjects(projects.filter(p => p.id !== id));
+  };
+
   const filteredProjects = projects.filter((p) =>
     p.title.toLowerCase().includes(searchTerm.toLowerCase())
   );
 
   return (
-   <div className="app">
-  <h1>Project Showcaser</h1>
-
-  <div className="soft-card">
-    <AddProjectForm addProject={addProject} />
-  </div>
-
-  <div className="soft-card project-section">
-    <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
-    <ProjectList projects={filteredProjects} />
-  </div>
-</div>
+    <div className="app">
+      <h1>Project Showcaser</h1>
+      <div className="soft-card">
+        <AddProjectForm addProject={addProject} />
+      </div>
+      <div className="soft-card project-section">
+        <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
+        <ProjectList projects={filteredProjects} onDelete={deleteProject} />
+      </div>
+    </div>
   );
 }
 
